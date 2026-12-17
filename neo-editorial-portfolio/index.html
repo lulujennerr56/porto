@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio pribadi LU'LU UL WAFIROH, Mahasiswa Sistem Informasi. Menampilkan profil, keahlian, sertifikat, dan proyek yang dikerjakan." />
+  <meta name="author" content="LU'LU UL WAFIROH" />
+  <meta name="theme-color" content="#F7FAFD" />
+  <title>LU'LU UL WAFIROH &ndash; Personal Portfolio</title>
+
+  <!-- Favicon monogram -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23A8CBE8'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%231C2B44' text-anchor='middle'%3ELW%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Playfair Display (heading) + DM Sans (isi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Menandai bahwa JavaScript aktif, agar animasi reveal tidak menyembunyikan konten bila JS dimatikan -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="#home" aria-label="Kembali ke bagian Home">
+        <span class="brand__mark" aria-hidden="true">LW</span>
+        <span class="brand__text">
+          <strong>LU'LU UL WAFIROH</strong>
+          <small>Mahasiswa Sistem Informasi</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="#home"><span class="nav__num">01</span>Home</a></li>
+          <li><a class="nav__link" href="#about"><span class="nav__num">02</span>About</a></li>
+          <li><a class="nav__link" href="#skills"><span class="nav__num">03</span>Skills</a></li>
+          <li><a class="nav__link" href="#certificates"><span class="nav__num">04</span>Certificates</a></li>
+          <li><a class="nav__link" href="#projects"><span class="nav__num">05</span>Projects</a></li>
+          <li><a class="nav__link" href="#contact"><span class="nav__num">06</span>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <a class="btn btn--primary btn--sm navbar__cta" href="#contact">Hubungi Saya</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+    <span class="navbar__progress" id="scrollProgress" aria-hidden="true"></span>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <main id="main">
+    <!-- ================= HOME / PROFILE ================= -->
+    <section class="hero" id="home">
+      <span class="deco deco--blob" aria-hidden="true"></span>
+      <span class="deco deco--ring" aria-hidden="true"></span>
+      <span class="deco deco--dots" aria-hidden="true"></span>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="eyebrow">Portofolio Pribadi</p>
+          <h1 class="hero__title">
+            Halo, saya
+            <span class="text-accent">LU'LU UL WAFIROH</span>
+          </h1>
+          <p class="hero__role">Mahasiswa Sistem Informasi</p>
+          <p class="hero__desc">
+            Saya berfokus pada pengembangan sistem informasi berbasis web, perancangan basis data,
+            serta perancangan antarmuka yang bersih dan mudah digunakan. Saya senang mengubah
+            kebutuhan pengguna menjadi solusi digital yang rapi, fungsional, dan nyaman dipakai.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">
+              Lihat Proyek Saya
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn--outline" href="#contact">Hubungi Saya</a>
+          </div>
+
+          <ul class="socials" aria-label="Tautan sosial media">
+            <li>
+              <a href="mailto:luluulwafiroh@gmail.com" aria-label="Kirim email">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z" /><path d="M3 6l9 7 9-7" /></svg>
+              </a>
+            </li>
+            <li>
+              <!-- Ganti dengan URL LinkedIn milik Anda -->
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4.6" /><path d="M8 10.6V17" /><path d="M8 7.4v.1" /><path d="M12 17v-3.6a2.1 2.1 0 0 1 4.2 0V17" /></svg>
+              </a>
+            </li>
+            <li>
+              <!-- Ganti dengan URL GitHub milik Anda -->
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.5 1.4-4.5-2.4-6.3-2.9m12.6 5.9v-3.7a3.2 3.2 0 0 0-.9-2.5c3-.3 4.6-1.8 4.6-5.5a4.3 4.3 0 0 0-1.2-3 4 4 0 0 0-.1-3s-1.3-.4-4.4 1.6a11.4 11.4 0 0 0-6 0C5.3 3.3 4 3.7 4 3.7a4 4 0 0 0-.1 3 4.3 4.3 0 0 0-1.2 3c0 3.7 1.6 5.2 4.6 5.5a3.2 3.2 0 0 0-.9 2.5V22" /></svg>
+              </a>
+            </li>
+            <li>
+              <!-- Ganti dengan URL Instagram milik Anda -->
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1.2" /></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal reveal--delay">
+          <div class="photo-frame">
+            <!-- Foto profil milik LU'LU UL WAFIROH -->
+            <img
+              src="assets/images/PROFIL.jpeg"
+              alt="Foto profil LU'LU UL WAFIROH"
+              width="640" height="800" loading="eager" decoding="async" />
+          </div>
+          <div class="hero__badge hero__badge--top">
+            <span class="hero__badge-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M4 5h16v11H4z" /><path d="M9 20h6" /><path d="M12 16v4" /></svg>
+            </span>
+            <span>
+              <strong>Web Development</strong>
+              <small>Fokus utama</small>
+            </span>
+          </div>
+          <div class="hero__badge hero__badge--bottom">
+            <span class="hero__badge-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3" /><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6" /><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" /></svg>
+            </span>
+            <span>
+              <strong>Basis Data</strong>
+              <small>MySQL &amp; Supabase</small>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <a class="scroll-hint" href="#about">
+          <span class="scroll-hint__dot" aria-hidden="true"></span>
+          Gulir ke bawah
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Kenali Saya</p>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-sub">
+            Mahasiswa Sistem Informasi yang percaya bahwa teknologi terbaik adalah teknologi
+            yang sederhana, terstruktur, dan benar-benar menyelesaikan masalah penggunanya.
+          </p>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__media reveal">
+            <img
+              src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=minimal%20elegant%20study%20desk%20flat%20lay%20with%20laptop%2C%20notebook%2C%20coffee%20cup%20and%20headphones%2C%20soft%20pastel%20blue%20and%20white%20tones%2C%20clean%20bright%20natural%20light&image_size=landscape_4_3"
+              alt="Meja kerja minimalis dengan laptop dan buku catatan"
+              width="1200" height="900" loading="lazy" decoding="async" />
+            <div class="about__media-note">
+              <strong>Sistem Informasi</strong>
+              <span>Analisis &middot; Perancangan &middot; Implementasi</span>
+            </div>
+          </div>
+
+          <div class="about__body reveal reveal--delay">
+            <p>
+              Saya <strong>LU'LU UL WAFIROH</strong>, mahasiswa Program Studi Sistem Informasi.
+              Selama menempuh pendidikan, saya mengerjakan berbagai proyek akademik maupun mandiri
+              mulai dari analisis kebutuhan, perancangan basis data, pembuatan antarmuka,
+              hingga implementasi sistem berbasis web.
+            </p>
+            <p>
+              Saya menikmati proses menyusun struktur data yang efisien dan merancang tampilan yang
+              bersih agar pengguna dapat menyelesaikan pekerjaannya dengan cepat dan tanpa kebingungan.
+              Saya juga terbiasa bekerja dalam tim, menerima masukan, dan belajar teknologi baru
+              sesuai kebutuhan proyek.
+            </p>
+
+            <ul class="about__info">
+              <li><span>Nama Lengkap</span><strong>LU'LU UL WAFIROH</strong></li>
+              <li><span>Status</span><strong>Mahasiswa Sistem Informasi</strong></li>
+              <li><span>Bidang Minat</span><strong>Web Development &amp; Data</strong></li>
+              <li><span>Domisili</span><strong>Indonesia</strong></li>
+            </ul>
+
+            <div class="about__actions">
+              <a class="btn btn--primary" href="#contact">
+                Ayo Berkolaborasi
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <a class="btn btn--ghost" href="#skills">Lihat Keahlian</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Angka berikut adalah contoh, silakan sesuaikan dengan data Anda -->
+        <div class="stats">
+          <div class="stat reveal">
+            <strong class="stat__value" data-count="3" data-suffix="+">0</strong>
+            <span class="stat__label">Tahun Belajar</span>
+          </div>
+          <div class="stat reveal reveal--delay">
+            <strong class="stat__value" data-count="6" data-suffix="+">0</strong>
+            <span class="stat__label">Proyek Dikerjakan</span>
+          </div>
+          <div class="stat reveal reveal--delay-2">
+            <strong class="stat__value" data-count="6" data-suffix="">0</strong>
+            <span class="stat__label">Sertifikat</span>
+          </div>
+          <div class="stat reveal reveal--delay-3">
+            <strong class="stat__value" data-count="10" data-suffix="+">0</strong>
+            <span class="stat__label">Teknologi Dikuasai</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY SKILLS ================= -->
+    <section class="section section--alt" id="skills">
+      <span class="deco deco--blob deco--blob-2" aria-hidden="true"></span>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Kemampuan</p>
+          <h2 class="section-title">My Skills</h2>
+          <p class="section-sub">
+            Kombinasi kemampuan teknis dan non-teknis yang saya gunakan untuk membangun
+            sistem informasi dari tahap perencanaan sampai tahap rilis.
+          </p>
+        </header>
+
+        <div class="skills__grid">
+          <div class="card skills__panel reveal">
+            <h3 class="card__title">Keahlian Teknis</h3>
+            <ul class="skill-bars">
+              <li class="skill-bar" data-level="90">
+                <div class="skill-bar__head"><span>HTML &amp; CSS</span><em>90%</em></div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </li>
+              <li class="skill-bar" data-level="82">
+                <div class="skill-bar__head"><span>JavaScript</span><em>82%</em></div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </li>
+              <li class="skill-bar" data-level="85">
+                <div class="skill-bar__head"><span>MySQL &amp; Perancangan Basis Data</span><em>85%</em></div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </li>
+              <li class="skill-bar" data-level="78">
+                <div class="skill-bar__head"><span>PHP &amp; Laravel</span><em>78%</em></div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </li>
+              <li class="skill-bar" data-level="80">
+                <div class="skill-bar__head"><span>UI/UX Design (Figma)</span><em>80%</em></div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </li>
+              <li class="skill-bar" data-level="72">
+                <div class="skill-bar__head"><span>Python untuk Analisis Data</span><em>72%</em></div>
+                <div class="skill-bar__track"><span class="skill-bar__fill"></span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills__side">
+            <article class="card skill-card reveal reveal--delay">
+              <span class="skill-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M8 6l-5 6 5 6" /><path d="M16 6l5 6-5 6" /></svg>
+              </span>
+              <h3 class="skill-card__title">Pengembangan Web</h3>
+              <p class="skill-card__desc">Membangun antarmuka responsif dan halaman yang aksesibel dengan HTML, CSS, dan JavaScript.</p>
+            </article>
+
+            <article class="card skill-card reveal reveal--delay-2">
+              <span class="skill-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3" /><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6" /></svg>
+              </span>
+              <h3 class="skill-card__title">Basis Data</h3>
+              <p class="skill-card__desc">Merancang relasi tabel, normalisasi, query SQL, serta menyimpan dan mengelola data pengguna.</p>
+            </article>
+
+            <article class="card skill-card reveal reveal--delay-3">
+              <span class="skill-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z" /><path d="M3 13l9 5 9-5" /></svg>
+              </span>
+              <h3 class="skill-card__title">Analisis Sistem</h3>
+              <p class="skill-card__desc">Menggali kebutuhan pengguna, menyusun alur sistem, dan menyiapkan dokumentasi rancangan.</p>
+            </article>
+
+            <article class="card skill-card reveal reveal--delay-4">
+              <span class="skill-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" /><path d="M3 20c0-3 2.7-5 6-5s6 2 6 5" /><path d="M17 8h4M17 12h4M17 16h4" /></svg>
+              </span>
+              <h3 class="skill-card__title">Kolaborasi &amp; Komunikasi</h3>
+              <p class="skill-card__desc">Bekerja dalam tim, mengelola waktu, dan menyampaikan ide secara jelas kepada rekan maupun pengguna.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="tools reveal">
+          <p class="tools__label">Alat yang biasa saya gunakan</p>
+          <ul class="tools__list">
+            <li>Visual Studio Code</li>
+            <li>Git &amp; GitHub</li>
+            <li>Figma</li>
+            <li>Supabase</li>
+            <li>Bootstrap</li>
+            <li>Tailwind CSS</li>
+            <li>Laragon / XAMPP</li>
+            <li>Looker Studio</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY CERTIFICATES ================= -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Pencapaian</p>
+          <h2 class="section-title">My Certificates</h2>
+          <p class="section-sub">
+            Beberapa sertifikat pelatihan dan kompetensi yang saya ikuti sebagai bentuk
+            pengembangan kemampuan di bidang teknologi informasi.
+          </p>
+        </header>
+
+        <div class="cert-grid">
+          <figure class="cert-card reveal" data-cert="Career in the Age of AI: Adaptasi, Peluang, dan Tantangan di Dunia Industri Modern">
+            <button class="cert-card__media" type="button" aria-label="Lihat pratinjau sertifikat Career in the Age of AI">
+              <img
+                src="assets/images/certificates/sertifikat-01-ai-career-enigmacamp.jpg"
+                alt="Sertifikat Webinar ENIGMA CAMP — Career in the Age of AI" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="cert-card__zoom" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M16.5 16.5L21 21" /><path d="M11 8v6M8 11h6" /></svg>
+              </span>
+            </button>
+            <figcaption class="cert-card__body">
+              <h3>Career in the Age of AI: Adaptasi, Peluang, dan Tantangan di Dunia Industri Modern</h3>
+              <p class="cert-card__meta">Webinar ENIGMA CAMP &middot; 28 November 2025</p>
+              <button class="link-btn" type="button" data-cert-trigger>Lihat Sertifikat</button>
+            </figcaption>
+          </figure>
+
+          <figure class="cert-card reveal reveal--delay" data-cert="Mengenal dan Membangun AI Financial Chatbot: Dari Konsep hingga Implementasi">
+            <button class="cert-card__media" type="button" aria-label="Lihat pratinjau sertifikat AI Financial Chatbot">
+              <img
+                src="assets/images/certificates/sertifikat-02-ai-financial-chatbot.jpg"
+                alt="Sertifikat Webinar — AI Financial Chatbot" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="cert-card__zoom" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M16.5 16.5L21 21" /><path d="M11 8v6M8 11h6" /></svg>
+              </span>
+            </button>
+            <figcaption class="cert-card__body">
+              <h3>Mengenal dan Membangun AI Financial Chatbot: Dari Konsep hingga Implementasi</h3>
+              <p class="cert-card__meta">Webinar AI Financial Chatbot &middot; 2026</p>
+              <button class="link-btn" type="button" data-cert-trigger>Lihat Sertifikat</button>
+            </figcaption>
+          </figure>
+
+          <figure class="cert-card reveal reveal--delay-2" data-cert="Start Your Data Journey: Langkah Awal Menjadi Data Scientist">
+            <button class="cert-card__media" type="button" aria-label="Lihat pratinjau sertifikat Start Your Data Journey">
+              <img
+                src="assets/images/certificates/sertifikat-03-data-science-dicoding.jpg"
+                alt="Sertifikat Webinar Data Science — Start Your Data Journey" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="cert-card__zoom" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M16.5 16.5L21 21" /><path d="M11 8v6M8 11h6" /></svg>
+              </span>
+            </button>
+            <figcaption class="cert-card__body">
+              <h3>Start Your Data Journey: Langkah Awal Menjadi Data Scientist</h3>
+              <p class="cert-card__meta">Webinar Data Science &middot; Didukung Dicoding &middot; 2025</p>
+              <button class="link-btn" type="button" data-cert-trigger>Lihat Sertifikat</button>
+            </figcaption>
+          </figure>
+
+          <figure class="cert-card reveal" data-cert="Bagaimana Machine Learning Membentuk Masa Depan">
+            <button class="cert-card__media" type="button" aria-label="Lihat pratinjau sertifikat Bagaimana Machine Learning Membentuk Masa Depan">
+              <img
+                src="assets/images/certificates/sertifikat-04-machine-learning-enigmacamp.jpg"
+                alt="Sertifikat Webinar ENIGMA CAMP — Bagaimana Machine Learning Membentuk Masa Depan" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="cert-card__zoom" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M16.5 16.5L21 21" /><path d="M11 8v6M8 11h6" /></svg>
+              </span>
+            </button>
+            <figcaption class="cert-card__body">
+              <h3>Bagaimana Machine Learning Membentuk Masa Depan</h3>
+              <p class="cert-card__meta">Webinar ENIGMA CAMP &middot; 03 Juni 2025</p>
+              <button class="link-btn" type="button" data-cert-trigger>Lihat Sertifikat</button>
+            </figcaption>
+          </figure>
+
+          <figure class="cert-card reveal reveal--delay" data-cert="Narasraya Literasi 2026">
+            <button class="cert-card__media" type="button" aria-label="Lihat pratinjau sertifikat Narasraya Literasi 2026">
+              <img
+                src="assets/images/certificates/sertifikat-05-narasraya-literasi.jpg"
+                alt="Sertifikat Narasraya Literasi 2026" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="cert-card__zoom" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M16.5 16.5L21 21" /><path d="M11 8v6M8 11h6" /></svg>
+              </span>
+            </button>
+            <figcaption class="cert-card__body">
+              <h3>Narasraya Literasi 2026</h3>
+              <p class="cert-card__meta">Narasraya Literasi &middot; 24 Oktober 2026</p>
+              <button class="link-btn" type="button" data-cert-trigger>Lihat Sertifikat</button>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="section-note reveal">Klik pada gambar sertifikat untuk melihat pratinjau ukuran penuh.</p>
+      </div>
+    </section>
+
+    <!-- ================= MY PROJECTS ================= -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Karya</p>
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-sub">
+            Kumpulan proyek yang saya kerjakan, mulai dari sistem informasi berbasis web
+            hingga perancangan antarmuka aplikasi.
+          </p>
+        </header>
+
+        <!-- Ganti data proyek di bawah ini (judul, deskripsi, teknologi, gambar, dan tautan) dengan proyek asli Anda -->
+        <div class="project-grid">
+          <article class="card project-card reveal"
+            data-title="Sistem Informasi Perpustakaan"
+            data-image="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=modern%20library%20management%20web%20application%20dashboard%20on%20laptop%20screen%2C%20clean%20white%20and%20pastel%20blue%20interface%2C%20professional%20mockup&image_size=landscape_4_3"
+            data-url="https://github.com/"
+            data-tech="Laravel, MySQL, Bootstrap"
+            data-desc="Aplikasi pengelolaan perpustakaan untuk mencatat data buku, anggota, serta proses peminjaman dan pengembalian. Dilengkapi pencarian buku, perhitungan denda otomatis, dan laporan transaksi bulanan yang dapat dicetak oleh petugas.">
+            <div class="project-card__media">
+              <img
+                src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=modern%20library%20management%20web%20application%20dashboard%20on%20laptop%20screen%2C%20clean%20white%20and%20pastel%20blue%20interface%2C%20professional%20mockup&image_size=landscape_4_3"
+                alt="Tampilan aplikasi Sistem Informasi Perpustakaan" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="project-card__tag">Web App</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Sistem Informasi Perpustakaan</h3>
+              <p class="project-card__desc">
+                Pengelolaan data buku, anggota, peminjaman, dan laporan transaksi dalam satu dasbor.
+              </p>
+              <ul class="chips">
+                <li>Laravel</li><li>MySQL</li><li>Bootstrap</li>
+              </ul>
+              <div class="project-card__actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-detail>Lihat Detail</button>
+                <a class="btn btn--outline btn--sm" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                  Kunjungi Project
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6" /><path d="M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal--delay"
+            data-title="Website Profil Desa Digital"
+            data-image="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=village%20website%20homepage%20design%20displayed%20on%20desktop%20monitor%2C%20bright%20clean%20layout%20with%20pastel%20blue%20accents%2C%20mockup&image_size=landscape_4_3"
+            data-url="https://github.com/"
+            data-tech="HTML, CSS, JavaScript, Bootstrap"
+            data-desc="Website profil desa yang menampilkan potensi daerah, struktur pemerintahan, berita kegiatan, dan galeri produk UMKM. Dibuat responsif agar mudah diakses warga melalui ponsel maupun komputer.">
+            <div class="project-card__media">
+              <img
+                src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=village%20website%20homepage%20design%20displayed%20on%20desktop%20monitor%2C%20bright%20clean%20layout%20with%20pastel%20blue%20accents%2C%20mockup&image_size=landscape_4_3"
+                alt="Tampilan Website Profil Desa Digital" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="project-card__tag">Website</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Website Profil Desa Digital</h3>
+              <p class="project-card__desc">
+                Media informasi desa yang memuat profil, berita kegiatan, dan galeri produk UMKM.
+              </p>
+              <ul class="chips">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li>
+              </ul>
+              <div class="project-card__actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-detail>Lihat Detail</button>
+                <a class="btn btn--outline btn--sm" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                  Kunjungi Project
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6" /><path d="M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal--delay-2"
+            data-title="Aplikasi Kasir Toko Berbasis Web"
+            data-image="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=point%20of%20sale%20cashier%20web%20app%20interface%20on%20tablet%20screen%2C%20clean%20minimal%20pastel%20blue%20design%2C%20mockup&image_size=landscape_4_3"
+            data-url="https://github.com/"
+            data-tech="PHP, MySQL, Tailwind CSS"
+            data-desc="Aplikasi kasir untuk toko ritel yang menangani transaksi penjualan, pengelolaan stok barang, dan pencetakan struk. Stok barang otomatis berkurang setiap transaksi tersimpan sehingga data persediaan selalu akurat.">
+            <div class="project-card__media">
+              <img
+                src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=point%20of%20sale%20cashier%20web%20app%20interface%20on%20tablet%20screen%2C%20clean%20minimal%20pastel%20blue%20design%2C%20mockup&image_size=landscape_4_3"
+                alt="Tampilan Aplikasi Kasir Toko Berbasis Web" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="project-card__tag">Web App</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Aplikasi Kasir Toko Berbasis Web</h3>
+              <p class="project-card__desc">
+                Transaksi penjualan, pengelolaan stok, dan cetak struk dengan perhitungan otomatis.
+              </p>
+              <ul class="chips">
+                <li>PHP</li><li>MySQL</li><li>Tailwind</li>
+              </ul>
+              <div class="project-card__actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-detail>Lihat Detail</button>
+                <a class="btn btn--outline btn--sm" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                  Kunjungi Project
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6" /><path d="M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-title="Dashboard Analitik Penjualan"
+            data-image="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=sales%20analytics%20dashboard%20with%20charts%20and%20graphs%20on%20laptop%20screen%2C%20soft%20blue%20and%20white%20color%20scheme%2C%20clean%20ui&image_size=landscape_4_3"
+            data-url="https://github.com/"
+            data-tech="Python, Pandas, Looker Studio"
+            data-desc="Dasbor analitik yang mengolah data penjualan mentah menjadi visualisasi tren, produk terlaris, dan performa per wilayah. Proses pembersihan data dilakukan dengan Python sebelum divisualisasikan.">
+            <div class="project-card__media">
+              <img
+                src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=sales%20analytics%20dashboard%20with%20charts%20and%20graphs%20on%20laptop%20screen%2C%20soft%20blue%20and%20white%20color%20scheme%2C%20clean%20ui&image_size=landscape_4_3"
+                alt="Tampilan Dashboard Analitik Penjualan" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="project-card__tag">Data</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Dashboard Analitik Penjualan</h3>
+              <p class="project-card__desc">
+                Visualisasi tren penjualan, produk terlaris, dan performa wilayah dari data mentah.
+              </p>
+              <ul class="chips">
+                <li>Python</li><li>Pandas</li><li>Looker Studio</li>
+              </ul>
+              <div class="project-card__actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-detail>Lihat Detail</button>
+                <a class="btn btn--outline btn--sm" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                  Kunjungi Project
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6" /><path d="M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal--delay"
+            data-title="Aplikasi Manajemen Tugas"
+            data-image="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=task%20management%20web%20application%20kanban%20board%20interface%20on%20laptop%2C%20minimal%20pastel%20blue%20design%2C%20mockup&image_size=landscape_4_3"
+            data-url="https://github.com/"
+            data-tech="React, Supabase, CSS"
+            data-desc="Aplikasi pencatat tugas kuliah dengan papan kanban, tenggat waktu, dan penanda prioritas. Data disimpan pada Supabase sehingga mahasiswa dapat mengakses daftar tugas dari perangkat mana pun.">
+            <div class="project-card__media">
+              <img
+                src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=task%20management%20web%20application%20kanban%20board%20interface%20on%20laptop%2C%20minimal%20pastel%20blue%20design%2C%20mockup&image_size=landscape_4_3"
+                alt="Tampilan Aplikasi Manajemen Tugas" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="project-card__tag">Web App</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Aplikasi Manajemen Tugas</h3>
+              <p class="project-card__desc">
+                Papan kanban untuk mengatur tugas kuliah beserta prioritas dan tenggat waktunya.
+              </p>
+              <ul class="chips">
+                <li>React</li><li>Supabase</li><li>CSS</li>
+              </ul>
+              <div class="project-card__actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-detail>Lihat Detail</button>
+                <a class="btn btn--outline btn--sm" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                  Kunjungi Project
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6" /><path d="M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal--delay-2"
+            data-title="Desain UI/UX Aplikasi Kampus"
+            data-image="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=mobile%20app%20ui%20design%20mockup%20on%20smartphone%20screens%2C%20campus%20student%20application%2C%20soft%20pastel%20blue%20and%20white%2C%20elegant&image_size=landscape_4_3"
+            data-url="https://www.figma.com/"
+            data-tech="Figma, Design System, Prototyping"
+            data-desc="Perancangan antarmuka aplikasi layanan kampus mulai dari riset pengguna, wireframe, komponen desain, hingga prototipe interaktif yang siap diuji ke pengguna.">
+            <div class="project-card__media">
+              <img
+                src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=mobile%20app%20ui%20design%20mockup%20on%20smartphone%20screens%2C%20campus%20student%20application%2C%20soft%20pastel%20blue%20and%20white%2C%20elegant&image_size=landscape_4_3"
+                alt="Tampilan Desain UI/UX Aplikasi Kampus" loading="lazy" decoding="async" width="1200" height="900" />
+              <span class="project-card__tag">UI/UX</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Desain UI/UX Aplikasi Kampus</h3>
+              <p class="project-card__desc">
+                Riset pengguna, wireframe, dan prototipe interaktif aplikasi layanan mahasiswa.
+              </p>
+              <ul class="chips">
+                <li>Figma</li><li>Design System</li><li>Prototyping</li>
+              </ul>
+              <div class="project-card__actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-detail>Lihat Detail</button>
+                <a class="btn btn--outline btn--sm" href="https://www.figma.com/" target="_blank" rel="noopener noreferrer">
+                  Kunjungi Project
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6" /><path d="M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ME ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">Terhubung</p>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-sub">
+            Punya pertanyaan, tawaran kerja sama, atau ingin berdiskusi tentang proyek?
+            Silakan kirim pesan melalui formulir di bawah ini.
+          </p>
+        </header>
+
+        <div class="contact__grid">
+          <aside class="contact__info reveal">
+            <a class="contact-item" href="mailto:luluulwafiroh@gmail.com">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18v12H3z" /><path d="M3 6l9 7 9-7" /></svg>
+              </span>
+              <span class="contact-item__text">
+                <small>Email</small>
+                <strong>luluulwafiroh@gmail.com</strong>
+              </span>
+            </a>
+
+            <!-- Ganti nomor WhatsApp di bawah ini dengan nomor Anda (format internasional tanpa tanda +) -->
+            <a class="contact-item" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" /></svg>
+              </span>
+              <span class="contact-item__text">
+                <small>WhatsApp</small>
+                <strong>+62 812-3456-7890</strong>
+              </span>
+            </a>
+
+            <div class="contact-item contact-item--static">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z" /><circle cx="12" cy="10" r="2.6" /></svg>
+              </span>
+              <span class="contact-item__text">
+                <small>Domisili</small>
+                <strong>Indonesia</strong>
+              </span>
+            </div>
+
+            <div class="contact__note">
+              <p><strong>Waktu respons</strong></p>
+              <p>Pesan yang masuk akan saya balas melalui email pada hari kerja, biasanya dalam 1&ndash;2 hari.</p>
+              <span class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Terbuka untuk kolaborasi</span>
+            </div>
+          </aside>
+
+          <div class="card contact__form-card reveal reveal--delay">
+            <h3 class="card__title">Kirim Pesan</h3>
+            <p class="card__sub">Semua kolom bertanda <span class="req">*</span> wajib diisi.</p>
+
+            <form class="form" id="contactForm" novalidate>
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="name">Nama <span class="req">*</span></label>
+                  <input type="text" id="name" name="name" placeholder="Nama lengkap Anda" autocomplete="name" maxlength="100" aria-describedby="nameError" required />
+                  <p class="form__error" id="nameError" role="alert"></p>
+                </div>
+
+                <div class="form__group">
+                  <label for="email">Email <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" maxlength="150" aria-describedby="emailError" required />
+                  <p class="form__error" id="emailError" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form__group">
+                <label for="message">Pesan <span class="req">*</span></label>
+                <textarea id="message" name="message" rows="6" placeholder="Tuliskan pesan Anda di sini..." maxlength="1000" aria-describedby="messageError" required></textarea>
+                <div class="form__meta">
+                  <p class="form__error" id="messageError" role="alert"></p>
+                  <span class="form__counter" id="messageCounter">0/1000</span>
+                </div>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="submit" id="submitBtn">
+                <span class="btn__label">Kirim Pesan</span>
+                <span class="spinner" aria-hidden="true"></span>
+              </button>
+
+              <p class="form__hint">
+                Pesan Anda tersimpan dengan aman di basis data Supabase dan hanya dapat dibaca oleh pemilik website.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#home">
+          <span class="brand__mark" aria-hidden="true">LW</span>
+          <span class="brand__text">
+            <strong>LU'LU UL WAFIROH</strong>
+            <small>Mahasiswa Sistem Informasi</small>
+          </span>
+        </a>
+        <p class="footer__desc">
+          Portofolio pribadi yang berisi profil, keahlian, sertifikat, dan proyek yang
+          saya kerjakan di bidang sistem informasi.
+        </p>
+        <ul class="socials socials--footer" aria-label="Tautan sosial media">
+          <li>
+            <a href="mailto:luluulwafiroh@gmail.com" aria-label="Kirim email">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z" /><path d="M3 6l9 7 9-7" /></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3v11H4zM5.5 4.5A1.75 1.75 0 1 0 5.5 8a1.75 1.75 0 0 0 0-3.5zM10 9h3v1.5a3.3 3.3 0 0 1 2.9-1.6c2.3 0 3.6 1.4 3.6 4.1V20h-3v-6c0-1.4-.5-2.2-1.7-2.2-1.1 0-1.8.8-1.8 2.2v6h-3z" /></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 5-1.9 5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.2-.4-3.9 1.5a10.6 10.6 0 0 0-5.6 0C5.5 2.3 4.3 2.7 4.3 2.7a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 2.9 9.1c0 4.1 2 5.7 5 6a3.4 3.4 0 0 0-.9 2.6V21" /></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1.2" /></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigasi footer">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">My Skills</a></li>
+          <li><a href="#certificates">My Certificates</a></li>
+          <li><a href="#projects">My Projects</a></li>
+          <li><a href="#contact">Contact Me</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Keahlian Utama</h4>
+        <ul>
+          <li>Web Development</li>
+          <li>Perancangan Basis Data</li>
+          <li>UI/UX Design</li>
+          <li>Analisis Sistem</li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="mailto:luluulwafiroh@gmail.com">luluulwafiroh@gmail.com</a></li>
+          <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">+62 812-3456-7890</a></li>
+          <li><span>Indonesia</span></li>
+        </ul>
+        <a class="btn btn--outline btn--sm footer__cta" href="#contact">Kirim Pesan</a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year">2026</span> LU'LU UL WAFIROH. Seluruh hak cipta dilindungi.</p>
+      <p class="footer__made">Dibuat dengan HTML, CSS, JavaScript, dan Supabase.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+  </button>
+
+  <!-- ================= LIGHTBOX SERTIFIKAT ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau sertifikat" hidden>
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Tutup pratinjau">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImage" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ================= MODAL DETAIL PROJECT ================= -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <button class="modal__close" id="projectModalClose" type="button" aria-label="Tutup detail project">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    </button>
+    <div class="modal__body">
+      <img class="modal__image" id="projectModalImage" src="" alt="" />
+      <div class="modal__content">
+        <h3 class="modal__title" id="projectModalTitle"></h3>
+        <ul class="chips" id="projectModalChips"></ul>
+        <p class="modal__desc" id="projectModalDesc"></p>
+        <a class="btn btn--primary btn--sm" id="projectModalLink" href="#" target="_blank" rel="noopener noreferrer">
+          Buka Project
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6" /><path d="M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= NOTIFIKASI ================= -->
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Supabase JS SDK (hanya menggunakan anon/public key) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
